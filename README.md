@@ -1,4 +1,4 @@
-# Linux-Deep-Dives
+# Debian-Deep-Dives
 
 # Table of Contents
 
