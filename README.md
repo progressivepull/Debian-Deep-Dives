@@ -2,10 +2,15 @@
 
 # Table of Contents
 
+**Installing Software**
 * [Installing GitHub Desktop on Debian Linux](./Table_of_Contents/Installing_GitHub_Desktop_on_Debian_Linux/Installing_GitHub_Desktop_on_Debian_Linux.md)
 * [Install Git and SSH on Debian Linux](./Table_of_Contents/Install_Git_and_SSH_on_Debian_Linux/Install_Git_and_SSH_on_Debian_Linux.md)
 * [Working With Git on Debian Linux](./Table_of_Contents/Working_With_Git/Working_With_Git.md)
-                         
+         
+**Commands**
+* [Making a File Backup Copy](./Table_of_Contents/Making_a_File_Backup_Copy/Making_a_File_Backup_Copy.md)
+
+		 
 # Introduction to Debian Linux
 
 ## 1. What Is Debian?
