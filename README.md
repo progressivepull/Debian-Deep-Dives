@@ -8,6 +8,7 @@
 * [Working With Git on Debian Linux](./Table_of_Contents/Working_With_Git/Working_With_Git.md)
          
 **Commands**
+* [Debian user is not authorized to use sudo](./Table_of_Contents/Not_authorized_to_use_sudo/Not_authorized_to_use_sudo.md)
 * [Making a File Backup Copy](./Table_of_Contents/Making_a_File_Backup_Copy/Making_a_File_Backup_Copy.md)
 
 		 
