@@ -9,6 +9,8 @@
          
 **Commands**
 * [Debian user is not authorized to use sudo](./Table_of_Contents/Not_authorized_to_use_sudo/Not_authorized_to_use_sudo.md)
+* [Debian Developer Tools Installer — Complete Script](./Table_of_Contents/Debian_Installer_Script/Debian_Installer_Script.md)
+* [Recommended Debian Text Editors and Terminals](./Table_of_Contents/Debian_text_editors_and_terminals/Debian_text_editors_and_terminals.md)
 * [Making a File Backup Copy](./Table_of_Contents/Making_a_File_Backup_Copy/Making_a_File_Backup_Copy.md)
 
 		 
