@@ -27,6 +27,7 @@ The script also checks whether /opt/kafka/ already exists. If Kafka is already i
 ## 1. Create install-kafka.sh
 ```bash
 
+
 #!/usr/bin/env bash
 #
 # Apache Kafka installation for Debian
@@ -36,6 +37,12 @@ The script also checks whether /opt/kafka/ already exists. If Kafka is already i
 #
 
 set -Eeuo pipefail
+
+if [[ "$EUID" -ne 0 ]]; then
+    echo "Please run this script with sudo:"
+    echo "sudo bash ./install-kafka.sh"
+    exit 1
+fi
 
 KAFKA_VERSION="4.4.0"
 SCALA_VERSION="2.13"
@@ -59,9 +66,19 @@ fi
 # 1. Install dependencies
 echo "[1/9] Installing dependencies..."
 
+if apt-cache show openjdk-21-jdk >/dev/null 2>&1; then
+    JAVA_PACKAGE="openjdk-21-jdk"
+elif apt-cache show openjdk-17-jdk >/dev/null 2>&1; then
+    JAVA_PACKAGE="openjdk-17-jdk"
+else
+    echo "ERROR: No supported OpenJDK package found."
+    exit 1
+fi
+
+apt-get install -y "$JAVA_PACKAGE"
+
 apt-get update
 apt-get install -y \
-    openjdk-17-jdk \
     curl \
     wget \
     tar \
@@ -256,6 +273,7 @@ echo
 echo "View logs:"
 echo "sudo journalctl -u kafka -f"
 echo
+
 ```
 
 ## 2. Run the installation
