@@ -1,4 +1,3 @@
-```bash
 #!/usr/bin/env bash
 #
 # Apache Kafka 4.4.0 Installation for Debian
@@ -431,4 +430,3 @@ echo "Status:  sudo systemctl status kafka"
 echo "Logs:    sudo journalctl -u kafka -f"
 echo "Topics:  $KAFKA_HOME/bin/kafka-topics.sh --bootstrap-server localhost:9092 --list"
 echo
-```
