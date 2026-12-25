@@ -11,7 +11,7 @@
 * [Debian Developer Tools Installer — Complete Script](./Table_of_Contents/Debian_Installer_Script/Debian_Installer_Script.md)
 * [Recommended Debian Text Editors and Terminals](./Table_of_Contents/Debian_text_editors_and_terminals/Debian_text_editors_and_terminals.md)
 * [Install Podman Desktop on Debian Linux](./Table_of_Contents/Podman_Desktop/Podman_Desktop.md)
-
+* [Apache Kafka on Debian](./Table_of_Contents/Install_Kafka/Install_Kafka.md)
 
 **Commands**
 * [Making a File Backup Copy](./Table_of_Contents/Making_a_File_Backup_Copy/Making_a_File_Backup_Copy.md)
