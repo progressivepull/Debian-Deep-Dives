@@ -16,6 +16,29 @@
 **Commands**
 * [Making a File Backup Copy](./Table_of_Contents/Making_a_File_Backup_Copy/Making_a_File_Backup_Copy.md)
 
+**Download Script**
+* Install Recommended Debian Packages
+```bash
+sudo apt update
+
+sudo apt install -y \
+    geany \
+    kate \
+    neovim \
+    nano \
+    tilix \
+    terminator \
+    kitty \
+    tmux \
+    htop
+```
+* Debian Developer Tools Installer
+   - [install-dev-tools.sh](./Table_of_Contents/Debian_Installer_Script/install-dev-tools.sh)
+* Installing GitHub Desktop on Debian Linux
+   - [install-github-desktop.sh](./Table_of_Contents/Installing_GitHub_Desktop_on_Debian_Linux/install-github-desktop.sh)
+* Podman_Desktop
+   - [install-podman-desktop.sh](./Table_of_Contents/Podman_Desktop/install-podman-desktop.sh)
+
 		 
 # Introduction to Debian Linux
 
