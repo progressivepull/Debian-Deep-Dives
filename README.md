@@ -17,6 +17,14 @@
 * [Making a File Backup Copy](./Table_of_Contents/Making_a_File_Backup_Copy/Making_a_File_Backup_Copy.md)
 
 **Download Script**
+* Create the GitHub directory
+Use mkdir -p to create the GitHub directory (case-sensitive on Linux):
+```bash
+GITHUB_DIR="/home/john/GitHub"
+mkdir -p "${GITHUB_DIR}"
+echo "Created directory: ${GITHUB_DIR}"
+```
+  
 * Install Recommended Debian Packages
 ```bash
 sudo apt update
