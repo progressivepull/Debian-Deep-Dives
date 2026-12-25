@@ -77,7 +77,7 @@ Install and run
 ## 1. Create the script
 ```bash
 nano install-github-desktop.sh
-
+```
 
 Paste the entire script and save with Ctrl+O, Enter, then Ctrl+X.
 
