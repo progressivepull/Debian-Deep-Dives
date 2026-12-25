@@ -67,7 +67,7 @@ Optional: sudo usermod -aG docker 'john'  # then log out/in
 john@debian:~/Setup$ 
 ```
 
-# Download Script:    
+# Download Script    
 [install-dev-tools.sh](./install-dev-tools.sh)
 
 # Run Script Instructions
