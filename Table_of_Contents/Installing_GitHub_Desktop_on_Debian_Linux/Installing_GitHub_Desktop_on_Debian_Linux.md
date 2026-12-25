@@ -109,9 +109,10 @@ Here is the complete Bash installation script for GitHub Desktop on Debian 13, w
 - Architecture: amd64
 - Installation: Shiftkey community-maintained GitHub Desktop fork
 
-Script:      
+# Download Script
 [install-github-desktop.sh](./install-github-desktop.sh)
 
+# Script
 ```bash
 
 #!/bin/bash
