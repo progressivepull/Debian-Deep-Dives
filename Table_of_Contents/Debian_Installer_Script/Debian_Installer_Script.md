@@ -67,7 +67,7 @@ Optional: sudo usermod -aG docker 'john'  # then log out/in
 john@debian:~/Setup$ 
 ```
 
-# Script:    
+# Download Script:    
 [install-dev-tools.sh](./install-dev-tools.sh)
 
 # Run Script Instructions
@@ -97,7 +97,7 @@ chmod +x install-github-desktop.sh
 ```bash
 github-desktop
 ```
-
+# Script
 ```bash
 #!/usr/bin/env bash
 set -Eeuo pipefail
