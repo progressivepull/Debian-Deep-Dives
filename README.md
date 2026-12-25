@@ -15,6 +15,7 @@
 
 **Commands**
 * [Making a File Backup Copy](./Table_of_Contents/Making_a_File_Backup_Copy/Making_a_File_Backup_Copy.md)
+* [Debian user john is not authorized to use sudo](./Table_of_Contents/Not_authorized_to_use_sudo/Not_authorized_to_use_sudo.md)
 
 **Download Script**
   
