@@ -179,7 +179,7 @@ podman ps -a
 **Note:** Debian needs your user to have appropriate sudo access for the installation. If you still get the john is not in the sudoers file error from your previous Debian setup, the script will stop until that is fixed.
 
 # Download
-[install-podman-desktop.sh](./install-podman-desktop.sh)
+[install-podman-desktop.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-podman-desktop.sh)
 
 
 # [README](./../../README.md)

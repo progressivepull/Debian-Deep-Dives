@@ -68,7 +68,7 @@ john@debian:~/Setup$
 ```
 
 # Download Script    
-[install-dev-tools.sh](./install-dev-tools.sh)
+[install-dev-tools.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-dev-tools.sh)
 
 
 # Script

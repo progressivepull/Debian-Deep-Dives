@@ -33,13 +33,13 @@ sudo apt install -y \
     htop
 ```
 * Debian Developer Tools Installer
-   - [install-dev-tools.sh](./Table_of_Contents/Debian_Installer_Script/install-dev-tools.sh)
+   - [install-dev-tools.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-dev-tools.sh)
 * Installing GitHub Desktop on Debian Linux
-   - [install-github-desktop.sh](./Table_of_Contents/Installing_GitHub_Desktop_on_Debian_Linux/install-github-desktop.sh)
+   - [install-github-desktop.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-github-desktop.sh)
 * Podman_Desktop
-   - [install-podman-desktop.sh](./Table_of_Contents/Podman_Desktop/install-podman-desktop.sh)
+   - [install-podman-desktop.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-podman-desktop.sh)
 * Apache Kafka
-   - [install-kafka.sh](./Table_of_Contents/Install_Kafka/install-kafka.sh)
+   - [install-kafka.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-kafka.sh)
 		 
 # Introduction to Debian Linux
 

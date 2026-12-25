@@ -22,7 +22,7 @@ Apache Kafka+1
 
 The script also checks whether /opt/kafka/ already exists. If Kafka is already installed, it reuses that installation instead of downloading another copy.
 ## Dowload Script
-[install-kafka.sh](./install-kafka.sh)
+[install-kafka.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-kafka.sh)
 
 ## 1. Create install-kafka.sh
 ```bash
