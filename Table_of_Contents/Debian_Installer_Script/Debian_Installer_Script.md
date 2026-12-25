@@ -70,33 +70,7 @@ john@debian:~/Setup$
 # Download Script    
 [install-dev-tools.sh](./install-dev-tools.sh)
 
-# Run Script Instructions
 
-Install and run
-
-## 1. Create the script
-```bash
-nano install-github-desktop.sh
-```
-
-Paste the entire script and save with Ctrl+O, Enter, then Ctrl+X.
-
-## 2. Make it executable
-```bash
-chmod +x install-github-desktop.sh
-```
-
-
-## 3. Run it
-```bash
-./install-github-desktop.sh
-```
-
-
-## 4. Launch GitHub Desktop
-```bash
-github-desktop
-```
 # Script
 ```bash
 #!/usr/bin/env bash
