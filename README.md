@@ -38,7 +38,8 @@ sudo apt install -y \
    - [install-github-desktop.sh](./Table_of_Contents/Installing_GitHub_Desktop_on_Debian_Linux/install-github-desktop.sh)
 * Podman_Desktop
    - [install-podman-desktop.sh](./Table_of_Contents/Podman_Desktop/install-podman-desktop.sh)
-
+* Apache Kafka
+   - [install-kafka.sh](./Table_of_Contents/Install_Kafka/install-kafka.sh)
 		 
 # Introduction to Debian Linux
 
