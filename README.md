@@ -2,23 +2,23 @@
 
 # Table of Contents
 
-**Installing Software**
+## Installing Software
 * [Installing GitHub Desktop on Debian Linux](./Table_of_Contents/Installing_GitHub_Desktop_on_Debian_Linux/Installing_GitHub_Desktop_on_Debian_Linux.md)
 * [Install Git and SSH on Debian Linux](./Table_of_Contents/Install_Git_and_SSH_on_Debian_Linux/Install_Git_and_SSH_on_Debian_Linux.md)
 * [Working With Git on Debian Linux](./Table_of_Contents/Working_With_Git/Working_With_Git.md)
 * [Google Chrome your default browser on Debian Linux](./Table_of_Contents/Make_chrome_default_browser_on_Debian/Make_chrome_default_browser_on_Debian.md)        
 
-
+**Download Script**
 * [Debian Developer Tools Installer](./Table_of_Contents/Debian_Installer_Script/Debian_Installer_Script.md)
 * [Recommended Debian Text Editors and Terminals](./Table_of_Contents/Debian_text_editors_and_terminals/Debian_text_editors_and_terminals.md)
 * [Install Podman Desktop on Debian Linux](./Table_of_Contents/Podman_Desktop/Podman_Desktop.md)
 * [Apache Kafka on Debian](./Table_of_Contents/Install_Kafka/Install_Kafka.md)
 
-**Commands**
+## Commands**
 * [Making a File Backup Copy](./Table_of_Contents/Making_a_File_Backup_Copy/Making_a_File_Backup_Copy.md)
 * [Debian user john is not authorized to use sudo](./Table_of_Contents/Not_authorized_to_use_sudo/Not_authorized_to_use_sudo.md)
 
-**Download Script**
+## Download Script**
   
 * Install Recommended Debian Packages
 ```bash
