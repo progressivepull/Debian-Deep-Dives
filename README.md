@@ -35,8 +35,6 @@ sudo apt install -y \
    - [install-github-desktop.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-github-desktop.sh)
 
 **WORKING ON**
-* [Install Podman Desktop on Debian Linux](./Table_of_Contents/Podman_Desktop/Podman_Desktop.md)
-   - [install-podman-desktop.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-podman-desktop.sh)
 * [Apache Kafka on Debian](./Table_of_Contents/Install_Kafka/Install_Kafka.md)
    - [install-kafka.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-kafka.sh)
 		 
