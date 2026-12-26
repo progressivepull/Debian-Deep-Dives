@@ -2,10 +2,12 @@
 
 # Table of Contents
 
+## Tutorial
+* [Working With Git on Debian Linux](./Table_of_Contents/Working_With_Git/Working_With_Git.md)
+  
 ## Installing Software
 
 * [Install Git and SSH on Debian Linux](./Table_of_Contents/Install_Git_and_SSH_on_Debian_Linux/Install_Git_and_SSH_on_Debian_Linux.md)
-* [Working With Git on Debian Linux](./Table_of_Contents/Working_With_Git/Working_With_Git.md)
 * [Google Chrome your default browser on Debian Linux](./Table_of_Contents/Make_chrome_default_browser_on_Debian/Make_chrome_default_browser_on_Debian.md)        
 
 **Download Script**
