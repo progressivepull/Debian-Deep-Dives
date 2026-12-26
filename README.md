@@ -7,17 +7,6 @@
 * [Install Git and SSH on Debian Linux](./Table_of_Contents/Install_Git_and_SSH_on_Debian_Linux/Install_Git_and_SSH_on_Debian_Linux.md)
 * [Google Chrome your default browser on Debian Linux](./Table_of_Contents/Make_chrome_default_browser_on_Debian/Make_chrome_default_browser_on_Debian.md)  
   
-## Installing Software
-
-**Download Script**
-* [Install Recommended Debian Packages](./Table_of_Contents/Debian_text_editors_and_terminals/Debian_text_editors_and_terminals.md)
-* [Debian Developer Tools Installer](./Table_of_Contents/Debian_Installer_Script/Debian_Installer_Script.md)
-* [Installing GitHub Desktop on Debian Linux](./Table_of_Contents/Installing_GitHub_Desktop_on_Debian_Linux/Installing_GitHub_Desktop_on_Debian_Linux.md)
-
-**WORKING ON**
-* [Install Podman Desktop on Debian Linux](./Table_of_Contents/Podman_Desktop/Podman_Desktop.md)
-* [Apache Kafka on Debian](./Table_of_Contents/Install_Kafka/Install_Kafka.md)
-
 ## Commands
 * [Debian User john is NOT Authorized to Use Sudo](./Table_of_Contents/Not_authorized_to_use_sudo/Not_authorized_to_use_sudo.md)
 * [Making a File Backup Copy](./Table_of_Contents/Making_a_File_Backup_Copy/Making_a_File_Backup_Copy.md)
@@ -25,7 +14,7 @@
 
 ## Download Script**
   
-* Install Recommended Debian Packages
+* [Install Recommended Debian Packages](./Table_of_Contents/Debian_text_editors_and_terminals/Debian_text_editors_and_terminals.md)
 ```bash
 sudo apt update
 
@@ -40,14 +29,15 @@ sudo apt install -y \
     tmux \
     htop
 ```
-* Debian Developer Tools Installer
+* [Debian Developer Tools Installer](./Table_of_Contents/Debian_Installer_Script/Debian_Installer_Script.md)
    - [install-dev-tools.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-dev-tools.sh)
-* Installing GitHub Desktop on Debian Linux
+* [Installing GitHub Desktop on Debian Linux](./Table_of_Contents/Installing_GitHub_Desktop_on_Debian_Linux/Installing_GitHub_Desktop_on_Debian_Linux.md)
    - [install-github-desktop.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-github-desktop.sh)
 
-* Podman_Desktop
+**WORKING ON**
+* [Install Podman Desktop on Debian Linux](./Table_of_Contents/Podman_Desktop/Podman_Desktop.md)
    - [install-podman-desktop.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-podman-desktop.sh)
-* Apache Kafka
+* [Apache Kafka on Debian](./Table_of_Contents/Install_Kafka/Install_Kafka.md)
    - [install-kafka.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-kafka.sh)
 		 
 # Introduction to Debian Linux
