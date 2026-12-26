@@ -18,7 +18,7 @@
 * [Apache Kafka on Debian](./Table_of_Contents/Install_Kafka/Install_Kafka.md)
 
 ## Commands
-* [Debian user john is not authorized to use sudo](./Table_of_Contents/Not_authorized_to_use_sudo/Not_authorized_to_use_sudo.md)
+* [Debian User john is NOT Authorized to Use Sudo](./Table_of_Contents/Not_authorized_to_use_sudo/Not_authorized_to_use_sudo.md)
 * [Making a File Backup Copy](./Table_of_Contents/Making_a_File_Backup_Copy/Making_a_File_Backup_Copy.md)
 
 
