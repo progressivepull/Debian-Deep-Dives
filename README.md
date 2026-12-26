@@ -9,13 +9,14 @@
 * [Google Chrome your default browser on Debian Linux](./Table_of_Contents/Make_chrome_default_browser_on_Debian/Make_chrome_default_browser_on_Debian.md)        
 
 **Download Script**
+* [Install Recommended Debian Packages](./Table_of_Contents/Debian_text_editors_and_terminals/Debian_text_editors_and_terminals.md)
 * [Debian Developer Tools Installer](./Table_of_Contents/Debian_Installer_Script/Debian_Installer_Script.md)
 * [Installing GitHub Desktop on Debian Linux](./Table_of_Contents/Installing_GitHub_Desktop_on_Debian_Linux/Installing_GitHub_Desktop_on_Debian_Linux.md)
-* [Recommended Debian Text Editors and Terminals](./Table_of_Contents/Debian_text_editors_and_terminals/Debian_text_editors_and_terminals.md)
+
 * [Install Podman Desktop on Debian Linux](./Table_of_Contents/Podman_Desktop/Podman_Desktop.md)
 * [Apache Kafka on Debian](./Table_of_Contents/Install_Kafka/Install_Kafka.md)
 
-## Commands**
+## Commands
 * [Making a File Backup Copy](./Table_of_Contents/Making_a_File_Backup_Copy/Making_a_File_Backup_Copy.md)
 * [Debian user john is not authorized to use sudo](./Table_of_Contents/Not_authorized_to_use_sudo/Not_authorized_to_use_sudo.md)
 
@@ -40,6 +41,7 @@ sudo apt install -y \
    - [install-dev-tools.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-dev-tools.sh)
 * Installing GitHub Desktop on Debian Linux
    - [install-github-desktop.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-github-desktop.sh)
+
 * Podman_Desktop
    - [install-podman-desktop.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-podman-desktop.sh)
 * Apache Kafka
