@@ -115,6 +115,25 @@ Environment variables were configured in:
 ==============================================
 ```
 
+Check HTTPS & GitHub CLI Authentication
+```bash
+gh auth status
+```
+
+output
+```
+github.com
+  ✓ Logged in to github.com account progressivepull (keyring)
+  - Active account: true
+  - Git operations protocol: https
+  - Token: gho_************************************
+  - Expiring token that gh refreshes automatically
+  - Token expires: 2026-12-27T08:44:36Z (in about 8 hours)
+  - Refresh token expires: 2027-06-27T00:44:36Z (in about 6 months)
+  - Token scopes: 'gist', 'read:org', 'repo', 'workflow'
+```
+
+
 My recommendation: Keep Java 21 as your default JDK for your Java and Maven development projects on Debian.
 
 # [README](./../../README.md)
