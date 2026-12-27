@@ -60,6 +60,13 @@ GitHub+3
 - OpenJDK
 
 ## 5. Completed Results
+
+Check the Git Configurations
+```bash
+git config edit --global
+```
+
+Output:
 ```
 ==============================================
  INSTALLATION VERSIONS
