@@ -63,7 +63,7 @@ GitHub+3
 
 Check the Git Configurations
 ```bash
-git config edit --global
+git config list
 ```
 
 Output:
