@@ -35,9 +35,6 @@ sudo apt install -y \
 * [Installing GitHub Desktop on Debian Linux](./Table_of_Contents/Installing_GitHub_Desktop_on_Debian_Linux/Installing_GitHub_Desktop_on_Debian_Linux.md)
    - [install-github-desktop.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-github-desktop.sh)
 
-**WORKING ON**
-* [Apache Kafka on Debian](./Table_of_Contents/Install_Kafka/Install_Kafka.md)
-   - [install-kafka.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-kafka.sh)
 		 
 # Introduction to Debian Linux
 
