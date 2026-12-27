@@ -31,57 +31,7 @@ sudo apt install -y \
 ```
 * [Debian Developer Tools Installer](./Table_of_Contents/Debian_Installer_Script/Debian_Installer_Script.md)
    - [install-dev-tools.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-dev-tools.sh)
-   
-```
-==============================================
- INSTALLATION VERSIONS
-==============================================
-Chrome:                Google Chrome 159.0.8154.112 
-Git:                   git version 2.47.3
-GitHub CLI:            gh version 2.108.0 (2026-12-16)
-You are trying to start Visual Studio Code as a super user which isn't recommended. If this was intended, please add the argument `--no-sandbox` and specify an alternate user data directory using the `--user-data-dir` argument.
-VS Code:               
-Java:                  openjdk version "21.0.13.1" 2026-11-17
-Java Compiler:         javac 21.0.13.1
-Maven:                 Apache Maven 3.9.9
-JAVA_HOME:             /usr/lib/jvm/java-21-openjdk-amd64
-MAVEN_HOME:            /usr/share/maven
-Atom:                  Installed
-
-==============================================
- NEXT STEPS
-==============================================
-1. Authenticate GitHub:
-   gh auth login
-
-2. Configure Git identity if needed:
-   git config --global user.name "Your Name"
-   git config --global user.email "your@email.com"
-
-3. Check Java:
-   java -version
-   javac -version
-
-4. Check Maven:
-   mvn -version
-
-5. Launch VS Code:
-   code .
-
-6. Launch Atom:
-   atom
-
-Environment variables were configured in:
-   /etc/profile.d/java.sh
-   /etc/profile.d/maven.sh
-
-==============================================
- INSTALLATION WORKFLOW FINISHED
-==============================================
-```
-
-   
-   
+     
 * [Installing GitHub Desktop on Debian Linux](./Table_of_Contents/Installing_GitHub_Desktop_on_Debian_Linux/Installing_GitHub_Desktop_on_Debian_Linux.md)
    - [install-github-desktop.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-github-desktop.sh)
 
