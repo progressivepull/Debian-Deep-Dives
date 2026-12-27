@@ -38,6 +38,8 @@ sudo apt install -y \
 * [Installing Docker Engine and Docker Compose on Debian 12 or Debian 13](./Table_of_Contents/Install_Docker/Install_Docker.md)
    - [install-docker-compose.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-docker-compose.sh)
 
+* [Installation script for Apache Kafka on Debian](./Table_of_Contents/Install_Kafka/Install_Kafka.md)
+   - [install-kafka.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-kafka.sh)  
 
 		 
 # Introduction to Debian Linux
