@@ -35,6 +35,10 @@ sudo apt install -y \
 * [Installing GitHub Desktop on Debian Linux](./Table_of_Contents/Installing_GitHub_Desktop_on_Debian_Linux/Installing_GitHub_Desktop_on_Debian_Linux.md)
    - [install-github-desktop.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-github-desktop.sh)
 
+* [Installing Docker Engine and Docker Compose on Debian 12 or Debian 13](./Table_of_Contents/Install_Docker/Install_Docker.md)
+   - [install-docker-compose.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-docker-compose.sh)
+
+
 		 
 # Introduction to Debian Linux
 
