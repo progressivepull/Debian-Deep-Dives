@@ -41,6 +41,8 @@ sudo apt install -y \
 * [Installation script for Apache Kafka on Debian](./Table_of_Contents/Install_Kafka/Install_Kafka.md)
    - [install-kafka.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-kafka.sh)  
 
+Eclipse IDE
+   - [install-eclipse.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-eclipse.sh)
 		 
 # Introduction to Debian Linux
 
