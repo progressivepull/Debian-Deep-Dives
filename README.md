@@ -43,7 +43,11 @@ sudo apt install -y \
 
 * Eclipse IDE
    - [install-eclipse.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-eclipse.sh)
-		 
+   
+* [Commands Line Tools for Debian 12 and Debian 13 (64-bit AMD64)](./Table_of_Contents/Command_Line_Tools/Command_Line_Tools.md)  
+	- [verify-cli-tools.sh](https://github.com/progressivepull/Debain_Setup/blob/main/verify-cli-tools.sh)	
+
+	
 # Introduction to Debian Linux
 
 ## 1. What Is Debian?
