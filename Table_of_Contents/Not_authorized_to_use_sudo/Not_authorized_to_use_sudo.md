@@ -21,7 +21,7 @@ Enter the root password (not John's password).
 ## Step 2: Add john to sudo group
 Run:
 ```bash
-usermod -aG sudo john
+sudo usermod -aG sudo john
 ```
 
 Verify:
