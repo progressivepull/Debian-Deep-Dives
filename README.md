@@ -12,7 +12,7 @@
 * [Making a File Backup Copy](./Table_of_Contents/Making_a_File_Backup_Copy/Making_a_File_Backup_Copy.md)
 
 
-## Download Script**
+## Download Script
   
 * [Install Recommended Debian Packages](./Table_of_Contents/Debian_text_editors_and_terminals/Debian_text_editors_and_terminals.md)
 ```bash
@@ -29,6 +29,25 @@ sudo apt install -y \
     tmux \
     htop
 ```
+
+* [Debian Developer Tools Installer](./Table_of_Contents/Debian_Installer_Script/Debian_Installer_Script.md)
+   - [install-dev-tools.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-dev-tools.sh)
+     
+* [Installing GitHub Desktop on Debian Linux](./Table_of_Contents/Installing_GitHub_Desktop_on_Debian_Linux/Installing_GitHub_Desktop_on_Debian_Linux.md)
+   - [install-github-desktop.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-github-desktop.sh)
+
+* [Installing Docker Engine and Docker Compose on Debian 12 or Debian 13](./Table_of_Contents/Install_Docker/Install_Docker.md)
+   - [install-docker-compose.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-docker-compose.sh)
+
+* [Installation script for Apache Kafka on Debian](./Table_of_Contents/Install_Kafka/Install_Kafka.md)
+   - [install-kafka.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-kafka.sh)  
+
+* Eclipse IDE
+   - [install-eclipse.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-eclipse.sh)
+   
+* [Commands Line Tools for Debian 12 and Debian 13 (64-bit AMD64)](./Table_of_Contents/Command_Line_Tools/Command_Line_Tools.md)  
+	- [verify-cli-tools.sh](https://github.com/progressivepull/Debain_Setup/blob/main/verify-cli-tools.sh)
+	  
 # Debian – Configure JavaScript Development Environment
 
 ## 1. Check Your Executable Directory
@@ -117,23 +136,7 @@ Your Debian JavaScript development environment should now have:
 
 **Result:** All global JavaScript commands should be accessible from your Debian terminal.
 
-* [Debian Developer Tools Installer](./Table_of_Contents/Debian_Installer_Script/Debian_Installer_Script.md)
-   - [install-dev-tools.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-dev-tools.sh)
-     
-* [Installing GitHub Desktop on Debian Linux](./Table_of_Contents/Installing_GitHub_Desktop_on_Debian_Linux/Installing_GitHub_Desktop_on_Debian_Linux.md)
-   - [install-github-desktop.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-github-desktop.sh)
 
-* [Installing Docker Engine and Docker Compose on Debian 12 or Debian 13](./Table_of_Contents/Install_Docker/Install_Docker.md)
-   - [install-docker-compose.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-docker-compose.sh)
-
-* [Installation script for Apache Kafka on Debian](./Table_of_Contents/Install_Kafka/Install_Kafka.md)
-   - [install-kafka.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-kafka.sh)  
-
-* Eclipse IDE
-   - [install-eclipse.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-eclipse.sh)
-   
-* [Commands Line Tools for Debian 12 and Debian 13 (64-bit AMD64)](./Table_of_Contents/Command_Line_Tools/Command_Line_Tools.md)  
-	- [verify-cli-tools.sh](https://github.com/progressivepull/Debain_Setup/blob/main/verify-cli-tools.sh)	
 
 	
 # Introduction to Debian Linux
