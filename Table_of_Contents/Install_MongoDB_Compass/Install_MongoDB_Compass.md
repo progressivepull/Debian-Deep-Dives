@@ -31,4 +31,5 @@ mongodb://localhost:27017
 
 Official instructions: [MongoDB Compass Installation Documentation](https://www.mongodb.com/docs/compass/install/).
 
-I can also write a combined Debian installer for MongoDB Server, MongoDB Shell (mongosh), and MongoDB Compass.
+
+# [README](./../../README.md)

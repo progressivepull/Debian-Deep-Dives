@@ -50,11 +50,11 @@ sudo apt install -y \
 * [Commands Line Tools for Debian 12 and Debian 13 (64-bit AMD64)](./Table_of_Contents/Command_Line_Tools/Command_Line_Tools.md)  
 	- [verify-cli-tools.sh](https://github.com/progressivepull/Debain_Setup/blob/main/verify-cli-tools.sh)
 	
- * [Install MongoDB Console on Debian 12 / Debian 13](./Table_of_Contents/Install_MongoDB_Console/Install_Console.md)
+ * [Install MongoDB Console on Debian 12 / Debian 13](./Table_of_Contents/Install_MongoDB_Shell/Install_MongoDB_Shell.md)
 	- [install-mongodb.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-mongodb.sh)
 
  * [Install MongoDB Compass on Debian 12 / Debian 13](./Table_of_Contents/Install_MongoDB_Compass/Install_MongoDB_Compass.md)
-	- [install-docker-compose.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-docker-compose.sh)
+	- [install-mongodb-compass.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-mongodb-compass.sh)
 
 	
 # Debian – Configure JavaScript Development Environment

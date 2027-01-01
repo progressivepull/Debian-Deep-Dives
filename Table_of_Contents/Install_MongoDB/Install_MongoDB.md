@@ -279,3 +279,5 @@ My recommendation: Install MongoDB Server and Compass on your Debian development
 I can also create a complete Bash installer (install-mongodb.sh) for Debian 12/13 that automates these installation steps and verifies the service.
 
 For ongoing maintenance, you can also set up weekly MongoDB backup checks.
+
+# [README](./../../README.md)
