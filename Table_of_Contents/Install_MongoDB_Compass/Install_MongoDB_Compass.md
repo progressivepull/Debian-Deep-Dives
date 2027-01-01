@@ -23,7 +23,7 @@ mongodb-compass
 
 
 Use this connection string for your local MongoDB server:
-````
+```
 mongodb://localhost:27017
 ```
 
