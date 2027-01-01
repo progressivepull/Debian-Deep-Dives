@@ -6,7 +6,7 @@
 * [Working With Git on Debian Linux](./Table_of_Contents/Working_With_Git/Working_With_Git.md)
 * [Install Git and SSH on Debian Linux](./Table_of_Contents/Install_Git_and_SSH_on_Debian_Linux/Install_Git_and_SSH_on_Debian_Linux.md)
 * [Google Chrome your default browser on Debian Linux](./Table_of_Contents/Make_chrome_default_browser_on_Debian/Make_chrome_default_browser_on_Debian.md)  
-* [How to Install MongoDB on Debian 12 / Debian 13 ](./Table_of_Contents/Install_MongoDB/Install_MongoDB.md)
+
 
 
 ## Commands
@@ -53,10 +53,6 @@ sudo apt install -y \
  * [Install MongoDB Console on Debian 12 / Debian 13](./Table_of_Contents/Install_MongoDB_Shell/Install_MongoDB_Shell.md)
 	- [install-mongodb.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-mongodb.sh)
 
- * [Install MongoDB Compass on Debian 12 / Debian 13](./Table_of_Contents/Install_MongoDB_Compass/Install_MongoDB_Compass.md)
-	- [install-mongodb-compass.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-mongodb-compass.sh)
-
-	
 # Debian – Configure JavaScript Development Environment
 
 ## 1. Check Your Executable Directory
