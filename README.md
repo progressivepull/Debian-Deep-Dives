@@ -49,7 +49,11 @@ sudo apt install -y \
    
 * [Commands Line Tools for Debian 12 and Debian 13 (64-bit AMD64)](./Table_of_Contents/Command_Line_Tools/Command_Line_Tools.md)  
 	- [verify-cli-tools.sh](https://github.com/progressivepull/Debain_Setup/blob/main/verify-cli-tools.sh)
-	  
+	
+ * [Install MongoDB on Debian 12 / Debian 13](./Table_of_Contents/Install_MongoDB_Script/Install_MongoDB_Script.md)
+	- [install-mongodb.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-mongodb.sh)
+
+	
 # Debian – Configure JavaScript Development Environment
 
 ## 1. Check Your Executable Directory
