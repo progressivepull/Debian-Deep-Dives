@@ -14,7 +14,7 @@
 * [Making a File Backup Copy](./Table_of_Contents/Making_a_File_Backup_Copy/Making_a_File_Backup_Copy.md)
 
 
-## Download Script**
+## Download Script
   
 * [Install Recommended Debian Packages](./Table_of_Contents/Debian_text_editors_and_terminals/Debian_text_editors_and_terminals.md)
 ```bash
@@ -31,6 +31,7 @@ sudo apt install -y \
     tmux \
     htop
 ```
+
 * [Debian Developer Tools Installer](./Table_of_Contents/Debian_Installer_Script/Debian_Installer_Script.md)
    - [install-dev-tools.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-dev-tools.sh)
      
@@ -47,7 +48,97 @@ sudo apt install -y \
    - [install-eclipse.sh](https://github.com/progressivepull/Debain_Setup/blob/main/install-eclipse.sh)
    
 * [Commands Line Tools for Debian 12 and Debian 13 (64-bit AMD64)](./Table_of_Contents/Command_Line_Tools/Command_Line_Tools.md)  
-	- [verify-cli-tools.sh](https://github.com/progressivepull/Debain_Setup/blob/main/verify-cli-tools.sh)	
+	- [verify-cli-tools.sh](https://github.com/progressivepull/Debain_Setup/blob/main/verify-cli-tools.sh)
+	  
+# Debian – Configure JavaScript Development Environment
+
+## 1. Check Your Executable Directory
+
+Run:
+
+```bash
+ls -la /home/john/.local/bin
+```
+
+You should see executable links for Jest, Yarn, Webpack, node-gyp, and Playwright.
+
+## 2. Configure Your PATH
+
+Run:
+
+```bash
+echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc
+source ~/.bashrc
+hash -r
+```
+
+This adds the npm global executable directory to your PATH permanently.
+
+## 3. Check Executable Locations
+
+Run:
+
+```bash
+which jest
+which yarn
+which webpack
+which node-gyp
+which playwright
+```
+
+Expected locations:
+
+```text
+/home/john/.local/bin/jest
+/home/john/.local/bin/yarn
+/home/john/.local/bin/webpack
+/home/john/.local/bin/node-gyp
+/home/john/.local/bin/playwright
+```
+
+## 4. Verify Versions
+
+Run:
+
+```bash
+jest --version
+yarn --version
+webpack --version
+node-gyp --version
+playwright --version
+```
+
+Each command should display its installed version.
+
+## 5. Check Node.js and npm
+
+Run:
+
+```bash
+node --version
+npm --version
+npm config get prefix
+```
+
+These commands verify your Node.js version, npm version, and global package installation directory.
+
+## 6. Summary
+
+Your Debian JavaScript development environment should now have:
+
+| Package | Purpose |
+|---|---|
+| Node.js | JavaScript runtime |
+| npm | Node.js package manager |
+| Jest | JavaScript testing framework |
+| Yarn | Package manager |
+| Webpack | JavaScript module bundler |
+| node-gyp | Native Node.js module builder |
+| Playwright | Browser automation and testing |
+
+**Result:** All global JavaScript commands should be accessible from your Debian terminal.
+
+
 
 	
 # Introduction to Debian Linux
