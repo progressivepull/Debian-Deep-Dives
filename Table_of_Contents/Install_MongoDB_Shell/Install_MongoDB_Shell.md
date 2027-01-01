@@ -1,4 +1,4 @@
-# Install MongoDB on Debian 12 / Debian 13
+# Install MongoDB Console on Debian 12 / Debian 13
 
 Below is a complete **MongoDB 9.0 installer for Debian 12 / Debian 13**, following the structure and formatting of your Development Tools Installer.
 
