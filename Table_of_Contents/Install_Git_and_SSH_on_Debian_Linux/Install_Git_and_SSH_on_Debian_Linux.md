@@ -57,6 +57,16 @@ Press Enter to accept the default location:
 /home/youruser/.ssh/id_ed25519
 ```
 
+```
+john@debian:~$  cd /home/john/.ssh
+john@debian:~/.ssh$ ls -la
+total 16
+drwx------  2 john john 4096 Jan  2 00:11 .
+drwx------ 33 john john 4096 Jan  2 00:11 ..
+-rw-------  1 john john  419 Jan  2 00:11 id_ed25519
+-rw-r--r--  1 john john  107 Jan  2 00:11 id_ed25519.pub
+```
+
 Enter a passphrase when prompted.
 ## Step 6: Start SSH Agent
 ```bash
