@@ -85,7 +85,54 @@ Open GitHub SSH settings:
 GitHub SSH and GPG keysSelect New SSH key, paste your public key, and save it.
 
 Never upload or share your private key (id_ed25519).
-## Step 8: Test GitHub SSH connection
+
+This creates two files:
+| File	                   | Purpose                    | 
+|--------------------------|----------------------------| 
+| ~/.ssh/id_ed25519	       | Private key (never share)  | 
+| ~/.ssh/id_ed25519.pub	   | Public key (safe to share) | 
+
+Set SSH permissions
+```
+chmod 700 ~/.ssh
+chmod 600 ~/.ssh/id_ed25519
+chmod 644 ~/.ssh/id_ed25519.pub
+```
+
+## Step 8. Start SSH agent
+
+```bash
+eval "$(ssh-agent -s)"
+```
+
+Add your private key:
+```
+ssh-add ~/.ssh/id_ed25519
+```
+
+Verify:
+```
+ssh-add -l
+```
+
+## Step 9. Display your public key
+```bash
+cat ~/.ssh/id_ed25519.pub
+```
+
+Copy the entire output.
+
+## Step 10. Configure GitHub SSH
+Since you're working with GitHub repositories, you can configure SSH authentication.
+1. Open GitHub SSH and GPG Keys.
+2. Select New SSH key.
+3. Enter a title, such as Debian 13 VMware.
+4. Select Authentication Key.
+5. Paste your public key.
+6. Click Add SSH key.
+
+
+## Step 11: Test GitHub SSH connection
 Run:
 ```bash
 ssh -T git@github.com
@@ -98,7 +145,7 @@ Hi username! You've successfully authenticated,
 but GitHub does not provide shell access.
 
 
-## Step 9: Clone a GitHub repository using SSH
+## Step 12: Clone a GitHub repository using SSH
 ```bash
 git clone git@github.com:USERNAME/REPOSITORY.git
 ```
