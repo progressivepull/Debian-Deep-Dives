@@ -131,7 +131,7 @@ Since you're working with GitHub repositories, you can configure SSH authenticat
 5. Paste your public key.
 6. Click Add SSH key.
 
-<img src="Install_Git_and_SSH_on_Debian_Linux_media/media/image1.png" style="width:6.0in;height:7.0in" />
+<img src="Install_Git_and_SSH_on_Debian_Linux_media/media/image1.png" style="width:8.0in;height:7.0in" />
 
 ## Step 11: Test GitHub SSH connection
 Run:
