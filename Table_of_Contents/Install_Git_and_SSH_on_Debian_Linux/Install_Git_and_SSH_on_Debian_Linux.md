@@ -95,7 +95,7 @@ Verify:
 ssh-add -l
 ```
 
-<img src="Install_Git_and_SSH_on_Debian_Linux_media/media/image2.png" style="width:8.0in;height:3.0in" />
+<img src="Install_Git_and_SSH_on_Debian_Linux_media/media/image2.png" style="width:16.0in;height:1.0in" />
 
 ## Step 7: Add your SSH public key to GitHub
 Display your public key:
