@@ -56,11 +56,26 @@ Press Enter to accept the default location:
 ```
 /home/youruser/.ssh/id_ed25519
 ```
+Example:
+```
+john@debian:~$  cd /home/john/.ssh
+john@debian:~/.ssh$ ls -la
+total 16
+drwx------  2 john john 4096 Jan  2 00:11 .
+drwx------ 33 john john 4096 Jan  2 00:11 ..
+-rw-------  1 john john  419 Jan  2 00:11 id_ed25519
+-rw-r--r--  1 john john  107 Jan  2 00:11 id_ed25519.pub
+```
 
 Enter a passphrase when prompted.
 ## Step 6: Start SSH Agent
 ```bash
 eval "$(ssh-agent -s)"
+```
+Example:
+```
+john@debian:~$ eval "$(ssh-agent -s)"
+Agent pid 9039
 ```
 
 Add your private key:
@@ -68,10 +83,19 @@ Add your private key:
 ssh-add ~/.ssh/id_ed25519
 ```
 
+Example:
+```
+john@debian:~$ ssh-add ~/.ssh/id_ed25519
+Identity added: /home/john/.ssh/id_ed25519 (progressivepull@gmail.com)
+
+```
+
 Verify:
 ```bash
 ssh-add -l
 ```
+
+<img src="Install_Git_and_SSH_on_Debian_Linux_media/media/image2.png" style="width:8.0in;height:3.0in" />
 
 ## Step 7: Add your SSH public key to GitHub
 Display your public key:
